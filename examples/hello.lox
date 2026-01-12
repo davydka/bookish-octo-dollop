@@ -1,0 +1,4 @@
+// This is a simple Lox program
+// Once the interpreter is complete, this will run
+
+print "Hello, World!";

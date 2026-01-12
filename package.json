@@ -1,0 +1,35 @@
+{
+  "name": "lox-ts-interpreter",
+  "version": "0.1.0",
+  "description": "A TypeScript implementation of the Lox interpreter from Crafting Interpreters",
+  "main": "dist/main.js",
+  "bin": {
+    "lox": "./dist/main.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "watch": "nodemon --watch 'src/**/*.ts' --exec 'ts-node' src/main.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "clean": "rm -rf dist coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:62272/git/davydka/bookish-octo-dollop"
+  },
+  "keywords": ["interpreter", "lox", "crafting-interpreters", "compiler", "typescript"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.0.6",
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
