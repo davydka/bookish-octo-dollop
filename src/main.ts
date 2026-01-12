@@ -2,6 +2,7 @@
 
 import * as fs from 'fs';
 import * as readline from 'readline';
+import { Scanner } from './scanner/Scanner';
 
 class Lox {
   private static hadError = false;
@@ -54,9 +55,16 @@ class Lox {
   }
 
   private static run(source: string): void {
-    // TODO: This is where we'll add the scanner, parser, and interpreter
-    console.log(`[DEBUG] Running source: ${source}`);
-    console.log('Interpreter not yet implemented.');
+    // Scan the source code into tokens
+    const scanner = new Scanner(source);
+    const tokens = scanner.scanTokens();
+
+    // For now, just print the tokens
+    for (const token of tokens) {
+      console.log(token.toString());
+    }
+
+    // TODO: Add parser and interpreter
   }
 
   static error(line: number, message: string): void {
